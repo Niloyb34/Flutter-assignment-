@@ -1,1 +1,1 @@
-Place app screenshots here (splash.png, home.png, detail.png, add_edit.png, offline.png).
+Place app screenshots here (splash.jpeg, home.jpeg, detail.jpeg, add_edit.jpeg, offline.jpeg).
